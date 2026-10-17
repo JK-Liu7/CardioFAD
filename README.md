@@ -187,13 +187,10 @@ For questions, please contact Junkai Liu at [jxl1920@student.bham.ac.uk](mailto:
 If our work helps your research, please consider giving us a star ⭐ or citing CardioFAD.
 
 ```bibtex
-@misc{liu2026focusaligndiffusetimeseriesaware,
-      title={Focus, Align, and Diffuse: Time-Series-Aware Keyframe Diffusion for Cardiac Dynamic Synthesis from Sparse Observations}, 
-      author={Junkai Liu and Haofan Wu and Nay Aung and Joao A. C. Lima and Steffen E. Petersen and Le Zhang},
-      year={2026},
-      eprint={2610.19050},
-      archivePrefix={arXiv},
-      primaryClass={eess.IV},
-      url={https://arxiv.org/abs/2610.19050}, 
+@article{liu2026focus,
+  title={Focus, Align, and Diffuse: Time-Series-Aware Keyframe Diffusion for Cardiac Dynamic Synthesis from Sparse Observations},
+  author={Liu, Junkai and Wu, Haofan and Aung, Nay and Lima, Joao AC and Petersen, Steffen E and Zhang, Le},
+  journal={arXiv preprint arXiv:2610.19050},
+  year={2026}
 }
 ```
