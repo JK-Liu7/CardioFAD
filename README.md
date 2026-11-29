@@ -8,10 +8,17 @@
   <h2>Focus, Align, and Diffuse:<br>Time-Series-Aware Keyframe Diffusion for Cardiac Dynamic Synthesis from Sparse Observations</h2>
 
   <p>
-    <a href="https://arxiv.org/abs/2610.19050"><img src="https://img.shields.io/badge/arXiv-5783D1?style=for-the-badge&amp;logo=arxiv&amp;logoColor=white" alt="arXiv"></a>
-    <a href="https://arxiv.org/pdf/2610.19050"><img src="https://img.shields.io/badge/Paper-AF64CA?style=for-the-badge" alt="Paper"></a>
-    <a href="assets/CardioFAD_NeurIPS_2026_Poster.pdf"><img src="https://img.shields.io/badge/Poster-439986?style=for-the-badge" alt="Poster"></a>
+    <a href="https://arxiv.org/abs/2610.19050/"><img src="https://img.shields.io/badge/arXiv-5783D1?style=for-the-badge&amp;logo=arxiv&amp;logoColor=white" alt="arXiv"></a>
+    <a href="https://arxiv.org/pdf/2610.19050"><img src="https://img.shields.io/badge/Paper-AF64CA?style=for-the-badge&amp;logo=arxiv&amp;logoColor=white" alt="Paper"></a>
     <a href="https://cardiofad.github.io/"><img src="https://img.shields.io/badge/Project_Page-D5696C?style=for-the-badge" alt="Project Page"></a>
+  </p>
+  
+  <p>
+    <strong>
+      <a href="https://arxiv.org/pdf/2610.19050">📄 Paper</a> ·
+      <a href="assets/CardioFAD_NeurIPS_2026_Poster.pdf">🖼️ Poster</a> ·
+      <a href="https://cardiofad.github.io/">🌐 Website</a>
+    </strong>
   </p>
   
   <p>
