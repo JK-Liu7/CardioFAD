@@ -13,8 +13,10 @@
     <a href="https://cardiofad.github.io/"><img src="https://img.shields.io/badge/Project_Page-D5696C?style=for-the-badge&amp;logo=web&amp;logoColor=white" alt="Project Page"></a>
   </p>
 
+  <p>
     **[📄 Paper](https://arxiv.org/pdf/2610.19050) · [🖼️ Poster](assets/CardioFAD_NeurIPS_2026_Poster.pdf) · [🌐 Website](https://cardiofad.github.io/)**
-
+  </p>
+  
   <p>
     <a href="https://scholar.google.com/citations?user=w6XeRtAAAAAJ">Junkai Liu</a><sup>1</sup>,
     <a href="https://scholar.google.com/citations?user=FMQxkjQAAAAJ">Haofan Wu</a><sup>1</sup>,
