@@ -22,7 +22,7 @@
   </p>
   
   <p>
-    <a href="https://scholar.google.com/citations?user=w6XeRtAAAAAJ">Junkai Liu</a><sup>1</sup>,
+    <a href="https://junkailiu7.github.io/">Junkai Liu</a><sup>1</sup>,
     <a href="https://scholar.google.com/citations?user=FMQxkjQAAAAJ">Haofan Wu</a><sup>1</sup>,
     <a href="https://scholar.google.com/citations?user=K-_DAdgAAAAJ">Nay Aung</a><sup>2</sup>,
     <a href="https://profiles.hopkinsmedicine.org/provider/joao-lima/2706109">Joao A. C. Lima</a><sup>3</sup>,
